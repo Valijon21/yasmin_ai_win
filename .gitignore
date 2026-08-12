@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Large Model Binaries (Speech-to-Text & Text-to-Speech)
+models/
+models/*
+*.zip
+*.onnx
+*.onnx.json
+
+# Build & Compilation outputs (PyInstaller, etc.)
+build/
+dist/
+*.spec
+*.exe
+
+# Check/Temp outputs
+check_output.txt
+check_output2.txt
+check_output3.txt
+
+# Editor configurations
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Local system configuration overrides
+config.yaml.local
+config.yaml.secret
+.env
+secret.yaml

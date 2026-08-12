@@ -1,0 +1,4 @@
+offline_fallback: true
+theme: dark
+voice_speed: 150
+wake_word: jarvis
